@@ -11,9 +11,8 @@ author_profile: true  # 确保开启作者信息栏
 - Technical Program Committee for ACM MM
 
 ## Editor
-- Journal of Mathematics
-- International Journal of Applied and Computational Mathematics
-- Scientific Reports
+- IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+- IEEE Internet of Things Journal
 
 ### Guest Editor
 - IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (Generative AI for Remote Sensing Image Processing)

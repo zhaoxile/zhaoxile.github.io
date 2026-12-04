@@ -11,7 +11,7 @@ redirect_from:
   <section class="home-hero">
     <div class="home-hero__content">
       <a class="home-button home-button--ghost home-button--kicker" href="https://faculty.uestc.edu.cn/zhaoxile/zh_CN/index.htm">🏫 Official Faculty Homepage</a>
-      <div class="home-research-line">🔎 Research Interests: Artificial Intelligence, Data Science, Computational Science</div>
+      <div class="home-research-line">🔎 Research Interests: Artificial Intelligence, Scientific Computing, Image Processing, Data Science</div>
       <div class="home-links">
         <a class="home-button home-button--primary" href="https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=en">🎓 Full Publications (10,000+ citations)</a>
       </div>
@@ -58,6 +58,7 @@ redirect_from:
 -->
 
     <div class="home-news-list">
+      <div class="home-news__item"><span><em>2026.12</em></span><div>Our work on A Structure-Revealing Tensor Network Paradigm and Its Applications is accepted by <strong><em>IEEE Trans. Pattern Anal. Mach. Intell.</em></strong>.</div></div>
       <div class="home-news__item"><span><em>2026.12</em></span><div>Our work on A General Neural Framework for Fast Parametric Matrix Operations and its Applications is accepted by <strong><em>CSIAM Transactions on Applied Mathematics</em></strong>.</div></div>
       <div class="home-news__item"><span><em>2026.09</em></span><div>Our work on Neural Operator-Based Continuous Tensor Representation for Thick Cloud Removal in Multi-Resolution Remote Sensing Images is accepted by <strong><em>IEEE Trans. Geosci. Remote Sens.</em></strong>.</div></div>
       <div class="home-news__item"><span><em>2026.06</em></span><div>Our work on Empowering Tensor Network Decompositions by Nonlinear and Incompatible Tensor Contraction is published in <strong><em>SIAM Journal on Imaging Sciences</em></strong>.</div></div>
@@ -66,8 +67,6 @@ redirect_from:
       <div class="home-news__item"><span><em>2026.02</em></span><div>Our textbook on Mathematics in Artificial Intelligence Foundations and Experiments published by <strong><em>Higher Education Press</em></strong>. <a href="https://item.jd.com/10211512016165.html">[Link]</a></div></div>
       <div class="home-news__item"><span><em>2026.02</em></span><div>Our survey on Continuous Representation is accepted by <strong><em>SCIENCE CHINA Information Sciences</em></strong>. <a href="https://arxiv.org/abs/2505.15222">[Link]</a></div></div>
       <div class="home-news__item"><span><em>2026.02</em></span><div>Our work on Gaussian Splatting-based Low-rank Tensor Representation is accepted by <strong><em>CVPR</em></strong>. <a href="https://arxiv.org/abs/2511.14270">[Link]</a></div></div>
-      <div class="home-news__item"><span><em>2025.11</em></span><div>Our work on Importance-Aware Nonlocal Tensor Nuclear Norm is accepted by <strong><em>Inverse Problems</em></strong>. <a href="https://iopscience.iop.org/article/10.1088/1361-6420/ae2ef7">[Link]</a></div></div>
-      <div class="home-news__item"><span><em>2025.06</em></span><div>Our work on Dictionary-Based Block Term Decomposition is accepted by <strong><em>SIAM Journal on Imaging Sciences</em></strong>. <a href="https://epubs.siam.org/doi/10.1137/24M1718834">[Link]</a></div></div>
     </div>
   </section>
 </div>
