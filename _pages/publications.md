@@ -34,6 +34,14 @@ A curated list of representative publications. For the full list, please see my 
   <div class="pub-venue"><strong><em>Neural Networks</em></strong></div>
 </div>
 
+## 2027 {#y2027}
+
+<div class="pub-item">
+  <div class="pub-title">A General Neural Framework for Fast Parametric Matrix Operations and its Applications</div>
+  <div class="pub-authors">Chuan Wang, <strong>Xi-Le Zhao</strong>, Zhi-Long Han, Liang Li, Deyu Meng, Michael K. Ng</div>
+  <div class="pub-venue"><strong><em>CSIAM Transactions on Applied Mathematics</em></strong></div>
+</div>
+
 ## 2026 {#y2026}
 
 <div class="pub-item">

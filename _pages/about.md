@@ -58,6 +58,7 @@ redirect_from:
 -->
 
     <div class="home-news-list">
+      <div class="home-news__item"><span><em>2026.12</em></span><div>Our work on A General Neural Framework for Fast Parametric Matrix Operations and its Applications is accepted by <strong><em>CSIAM Transactions on Applied Mathematics</em></strong>.</div></div>
       <div class="home-news__item"><span><em>2026.09</em></span><div>Our work on Neural Operator-Based Continuous Tensor Representation for Thick Cloud Removal in Multi-Resolution Remote Sensing Images is accepted by <strong><em>IEEE Trans. Pattern Anal. Mach. Intell.</em></strong>.</div></div>
       <div class="home-news__item"><span><em>2026.09</em></span><div>Our work on Neural Operator-Based Continuous Tensor Representation for Thick Cloud Removal in Multi-Resolution Remote Sensing Images is accepted by <strong><em>IEEE Trans. Geosci. Remote Sens.</em></strong>.</div></div>
       <div class="home-news__item"><span><em>2026.06</em></span><div>Our work on Empowering Tensor Network Decompositions by Nonlinear and Incompatible Tensor Contraction is published in <strong><em>SIAM Journal on Imaging Sciences</em></strong>.</div></div>
