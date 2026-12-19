@@ -6,6 +6,8 @@ author_profile: true  # 确保开启作者信息栏
 
 # 🌐 Academic Services
 ## Program Committee
+- Area Chair for ICCV
+- Area Chair for ACM MM
 - Senior Program Committee for AAAI
 - Program Committee for IJCAI
 - Technical Program Committee for ACM MM
