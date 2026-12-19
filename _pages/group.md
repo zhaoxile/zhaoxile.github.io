@@ -16,6 +16,7 @@ author_profile: true
     <div class="group-list">
       <div class="group-row"><span>Class of 2021</span><p><a href="https://yun-yangliu.github.io/">Yun-Yang Liu</a> <em>(works at Anhui University)</em></p></div>
       <div class="group-row"><span>Class of 2022</span><p><a href="https://benzhengli.github.io/">Ben-Zheng Li</a> <em>(works at Central China Normal University)</em></p></div>
+      <div class="group-row"><span>Class of 2023</span><p><a href="https://wjz1355.github.io/">Wen-Jie Zheng</a> <em>(works at Chengdu University of Technology)</em></p></div>
     </div>
   </section>
 
