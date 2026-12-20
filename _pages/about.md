@@ -11,10 +11,34 @@ redirect_from:
   <section class="home-hero">
     <div class="home-hero__content">
       <a class="home-button home-button--ghost home-button--kicker" href="https://faculty.uestc.edu.cn/zhaoxile/zh_CN/index.htm">🏫 Official Faculty Homepage</a>
-      <div class="home-research-line">🔎 Research Interests: Artificial Intelligence, Scientific Computing, Image Processing, Data Science</div>
       <div class="home-links">
         <a class="home-button home-button--primary" href="https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=en">🎓 Full Publications (10,000+ citations)</a>
       </div>
+    </div>
+  </section>
+
+  <section class="home-research" aria-labelledby="research-heading">
+    <header class="home-research__header">
+      <div class="home-research__eyebrow">Research Interests</div>
+      <h2 id="research-heading">Our Research Directions</h2>
+    </header>
+    <div class="home-research__grid">
+      <article class="home-research__card">
+        <img src="{{ '/images/research/artificial-intelligence.jpg' | relative_url }}" alt="Neural network with connected layers of nodes" width="460" height="460">
+        <h3>Artificial Intelligence</h3>
+      </article>
+      <article class="home-research__card">
+        <img src="{{ '/images/research/scientific-computing.jpg' | relative_url }}" alt="Aircraft simulation with colorful airflow streamlines" width="460" height="460">
+        <h3>Scientific Computing</h3>
+      </article>
+      <article class="home-research__card">
+        <img src="{{ '/images/research/image-processing.jpg' | relative_url }}" alt="Stacked grayscale and color remote sensing image layers" width="460" height="460">
+        <h3>Image Processing</h3>
+      </article>
+      <article class="home-research__card">
+        <img src="{{ '/images/research/data-science.jpg' | relative_url }}" alt="Colorful three-dimensional curved point cloud" width="460" height="460">
+        <h3>Data Science</h3>
+      </article>
     </div>
   </section>
 
