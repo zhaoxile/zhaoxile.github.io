@@ -12,7 +12,7 @@ redirect_from:
     <div class="home-hero__content">
       <a class="home-button home-button--ghost home-button--kicker" href="https://faculty.uestc.edu.cn/zhaoxile/zh_CN/index.htm">🏫 Official Faculty Homepage</a>
       <div class="home-links">
-        <a class="home-button home-button--primary" href="https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=en">🎓 Full Publications (10,000+ citations)</a>
+        <a class="home-button home-button--primary" href="https://scholar.google.com/citations?user=88Zs8pAAAAAJ&hl=en">🎓 Google Scholar (10,000+ citations)</a>
       </div>
     </div>
   </section>
