@@ -141,6 +141,14 @@
   line-height: 1.55;
 }
 
+/* Compact sidebar academic links */
+.author__urls .author__citation-count {
+  display: block;
+  padding-left: 1.6em;
+  color: var(--global-text-color-light);
+  font-size: 0.85em;
+}
+
 /* Research directions */
 .home-research { margin: 1.8rem 0 2rem; padding: 1.6rem 0; }
 .home-research__header { margin-bottom: 1.6rem; text-align: center; }
